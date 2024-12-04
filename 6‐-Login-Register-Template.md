@@ -1,5 +1,7 @@
 # WordPress Login Register Template Documentation
 
+file path: [wp-content/themes/noorlms-portal-theme/template-login-register.php](wp-content/themes/noorlms-portal-theme/template-login-register.php)
+
 ## Overview
 The `Login Register` template is a custom WordPress page template designed to provide a combined login and registration interface. It utilizes a modular approach by including a separate template part for the login and registration functionality.
 
