@@ -1,5 +1,7 @@
 # WordPress Theme Header Documentation
 
+file path: [wp-content/themes/noorlms-portal-theme/header.php](wp-content/themes/noorlms-portal-theme/header.php)
+
 ## Overview
 The header file is a critical component of a WordPress theme. It handles the rendering of the `<head>` section and everything up to the start of the main content. This file is included using `get_header()` in template files and defines the initial structure and functionality of the theme.
 
