@@ -1,5 +1,7 @@
 # WordPress Home Template Documentation
 
+file path: [wp-content/themes/noorlms-portal-theme/template-home.php](wp-content/themes/noorlms-portal-theme/template-home.php)
+
 ## Overview
 The `Home` template is a custom page template designed to serve as the homepage of a WordPress site. It is built to handle specific user roles (like `student`) and dynamically load content using AJAX for better performance and user experience.
 
