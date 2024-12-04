@@ -1,5 +1,7 @@
 # BuddyBoss Child Theme Documentation
 
+file path: [wp-content/themes/noorlms-portal-theme/functions.php](wp-content/themes/noorlms-portal-theme/functions.php)
+
 This document provides detailed explanations and usage guidelines for the customizations and functionalities added to the BuddyBoss Child Theme.
 
 ---
