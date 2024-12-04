@@ -1,5 +1,6 @@
 ### WordPress AJAX Handlers Documentation
 
+file path: [wp-content/themes/noorlms-portal-theme/inc/ajax-calls.php](wp-content/themes/noorlms-portal-theme/inc/ajax-calls.php)
 ---
 
 #### **1. Dynamic Template Part Loading via AJAX**
