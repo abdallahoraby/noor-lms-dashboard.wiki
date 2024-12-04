@@ -1,5 +1,7 @@
 # WordPress Success Login Template Documentation
 
+file path: [wp-content/themes/noorlms-portal-theme/template-success-login.php](wp-content/themes/noorlms-portal-theme/template-success-login.php)
+
 ## Overview
 The `Success Login` template is a custom WordPress page template designed to handle successful login events. It uses a modular approach by including a separate template part to manage and display the success message or any related functionality.
 
