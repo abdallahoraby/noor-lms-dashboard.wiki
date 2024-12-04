@@ -1,5 +1,7 @@
 # WordPress Theme Footer Documentation
 
+file path: [wp-content/themes/noorlms-portal-theme/footer.php](wp-content/themes/noorlms-portal-theme/footer.php)
+
 ## Overview
 The footer file in a WordPress theme serves as the closing structure for the HTML document. It contains the closing tags for the main content and body elements, as well as essential hooks to ensure proper functionality of WordPress and plugins.
 
